@@ -30,6 +30,7 @@ The initial goal was to predict the `MTD_Cases` and `MTD_Deaths` for each month 
 - `Reg_Ave_Rainfall`	- Average rainfall (mm)
 
 **Time Indicator**
+- `Date` - Month given in dd-mm-yyyy format
 
 **Google Search Trends**
 
@@ -39,7 +40,6 @@ The initial goal was to predict the `MTD_Cases` and `MTD_Deaths` for each month 
 - `GTrend_Dengue_Med`	 - Search trend data for *'dengue medicine'*
 - `GTrend_Dengue_Sym` - Search trend data for *'dengue symptoms'*
 
-- `Date` - Month given in dd-mm-yyyy format
 
 ## Data Preparation
 
