@@ -26,7 +26,7 @@ The initial goal was to predict the `MTD_Cases` and `MTD_Deaths` for each month 
 
 **Weather data**
 
-- `Reg_Ave_Tem` - Average temperature (C$^o$)
+- `Reg_Ave_Tem` - Average temperature (Co)
 - `Reg_Ave_Rainfall`	- Average rainfall (mm)
 
 **Time Indicator**
