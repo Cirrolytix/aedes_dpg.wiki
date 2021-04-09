@@ -3,6 +3,8 @@
 Solutions are built with a model-view-controller paradigm, which 
 isolate application functionality into self-contained components:
 
+![](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a877d117-bc98-49a4-aa6e-14af0053abc7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a877d117-bc98-49a4-aa6e-14af0053abc7/Untitled.png)
+
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a877d117-bc98-49a4-aa6e-14af0053abc7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a877d117-bc98-49a4-aa6e-14af0053abc7/Untitled.png)
 
 - Models - are back-end components that access data stores and returns data for the use of the application
