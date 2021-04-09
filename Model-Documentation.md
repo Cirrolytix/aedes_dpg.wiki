@@ -14,7 +14,7 @@ Project AEDES predicts the number of dengue cases each month per location based 
 - Revert predictions from its differenced form to the original form
 - Plot dengue case predictions and actual cases
 
-The above modelling process was done on selected Philippine regions: NCR, Eastern Visayas, Western Visayas, and ARMM for the period of 2015-2018. All jupyter notebooks containing the current version of the source code can be found in the github repository. (link) 
+The above modelling process can be done on Philippine regions for the period of 2015-2018. All jupyter notebooks containing the current version of the source code can be found in the github repository.  
 
 ## Data
 
@@ -53,7 +53,7 @@ Stationarity of the time-series data was checked using the Augmented Dickey Full
 
 **Feature Engineering**
 
-In order to obtain a statistical model with stronger predictive performance, the time-series data must be transformed into features that would better represent as predictor variables through feature engineering.  In our dataset, cases were measured at the same as the predictor variables were measured.  It did not capture the period of time it took before predictor variables started to significantly affect dengue transmission. To account for the delayed effects of the predictor variables, we created lagged versions of all the weather and google trends data up to three months. The column containing months were also transformed into dummy variables to measure seasonality of dengue case data **(confirm with claire).** 
+In order to obtain a statistical model with stronger predictive performance, the time-series data must be transformed into features that would better represent as predictor variables through feature engineering.  In our dataset, cases were measured at the same as the predictor variables were measured.  It did not capture the period of time it took before predictor variables started to significantly affect dengue transmission. To account for the delayed effects of the predictor variables, we created lagged versions of all the weather and google trends data up to three months. The column containing months were also transformed into dummy variables to measure seasonality of dengue case data.
 
 **Training and Test Set**
 
@@ -69,4 +69,4 @@ With backward stepwise regression, the model starts will all the candidate featu
 
 **Model Performance Evaluation**
 
-Three sets of models which passed the diagnostic tests (**ask claire**) and have the highest adjusted R-square values were selected and visualized in the information portal of the dashboard.
+Three sets of models which passed the diagnostic tests and have the highest adjusted R-square values were selected and visualized in the information portal of the dashboard.
