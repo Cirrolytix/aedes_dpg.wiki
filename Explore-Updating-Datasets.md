@@ -11,7 +11,7 @@ With its current prototype version, information on the dashboard is only availab
 
 ## Google Search Trends
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b093e45f-cc71-4277-8d20-32e5c56fc228/dengue_-_Explore_-_Google_Trends_-_Google_Chrome_01_04_2021_1_52_55_pm_(2).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b093e45f-cc71-4277-8d20-32e5c56fc228/dengue_-_Explore_-_Google_Trends_-_Google_Chrome_01_04_2021_1_52_55_pm_(2).png)
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b093e45f-cc71-4277-8d20-32e5c56fc228/dengue_-_Explore_-_Google_Trends_-_Google_Chrome_01_04_2021_1_52_55_pm_(2).png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b093e45f-cc71-4277-8d20-32e5c56fc228/dengue_-_Explore_-_Google_Trends_-_Google_Chrome_01_04_2021_1_52_55_pm_%282%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210409%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210409T121345Z&X-Amz-Expires=86400&X-Amz-Signature=ebba0035bf3c526ef5090c566e7c4b2c03d472a35682256e8d808ba912789ffa&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22dengue_-_Explore_-_Google_Trends_-_Google_Chrome_01_04_2021_1_52_55_pm_%282%29.png%22)
 
 Search data of related dengue words from [Google Trends](https://trends.google.com/trends) are collected at the regional level using the following terms:
 
