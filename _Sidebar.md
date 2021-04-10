@@ -18,5 +18,5 @@
 [Functional Documentation](https://github.com/Cirrolytix/aedes_dpg/wiki/8.-Functional-Documentation)
 
 ## Best Practices
-[Principles for Digital Development]
-[Application Framework]
+[Principles for Digital Development](https://github.com/Cirrolytix/aedes_dpg/wiki/9.-Principles-for-Digital-Development)  
+[Application Framework](https://github.com/Cirrolytix/aedes_dpg/wiki/10.-Application-Framework)
