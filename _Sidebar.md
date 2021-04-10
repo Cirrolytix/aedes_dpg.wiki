@@ -1,5 +1,5 @@
 # Documentation
-[Start here!](https://github.com/Cirrolytix/aedes_dpg/wiki/1.-Documentation)  
+[Start here!](https://github.com/Cirrolytix/aedes_dpg/wiki/1.-Start-Here!)  
   
 ## Use 
 [Explore User Documentation](https://github.com/Cirrolytix/aedes_dpg/wiki/2.-Explore-User-Documentation)
