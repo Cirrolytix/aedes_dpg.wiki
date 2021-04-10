@@ -4,6 +4,7 @@
 ## Use 
 [Explore User Documentation](https://github.com/Cirrolytix/aedes_dpg/wiki/2.-Explore-User-Documentation)
 ## Implement
+[Explore Implementer Documentation](https://github.com/Cirrolytix/aedes_dpg/wiki/3.-Explore-Implementer-Documentation)
 
 ## Update Datasets
 [Explore Updating Datasets](https://github.com/Cirrolytix/aedes_dpg/wiki/4.-Explore-Updating-Datasets)
